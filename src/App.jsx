@@ -1,7 +1,7 @@
 import {useEffect,useState} from 'react';
 import {ArrowUpRight,ArrowDown,Sun,Moon,Menu,X,Github,Linkedin,Mail,Code2,Cloud} from 'lucide-react';
 import {motion,MotionConfig} from 'motion/react';
-import portrait from '../assets/images/portfolio.png';
+import portrait from '../assets/images/hero-portrait.jpeg';
 import resume from '../assets/docs/Resume.pdf';
 const links=[['About','about'],['Work','work'],['Contact','contact']];
 export default function App(){
