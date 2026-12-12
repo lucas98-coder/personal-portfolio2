@@ -2,7 +2,7 @@ import {useEffect,useState,useRef} from 'react';
 import {ArrowUpRight,ArrowDown,Sun,Moon,Menu,X,Github,Linkedin,Mail,Code2,Cloud} from 'lucide-react';
 import {motion,MotionConfig,useScroll,useSpring} from 'motion/react';
 import gsap from 'gsap';
-import portrait from '../assets/images/hero-portrait.jpeg';
+import portrait from '../assets/images/hero-cutout.png';
 import Experience from './Experience.jsx';
 import Projects from './Projects.jsx';
 import ProfileSections from './ProfileSections.jsx';
